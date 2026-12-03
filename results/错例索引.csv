@@ -1,0 +1,13 @@
+﻿pair,pair_count,role,test_index,true,predicted
+9->4,8,error,1232,9,4
+9->4,8,error,1901,9,4
+9->4,8,error,2406,9,4
+9->4,8,correct,7,9,9
+5->3,7,error,340,5,3
+5->3,7,error,1393,5,3
+5->3,7,error,2035,5,3
+5->3,7,correct,8,5,5
+6->5,6,error,1014,6,5
+6->5,6,error,2135,6,5
+6->5,6,error,3218,6,5
+6->5,6,correct,11,6,6

@@ -1,0 +1,12 @@
+/.venv/
+/data/
+/运行结果/
+/.env
+/.env.*
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.pt
+*.pth
+*执行记录.ipynb
+*.docx

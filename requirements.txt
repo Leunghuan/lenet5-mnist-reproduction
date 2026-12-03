@@ -1,0 +1,6 @@
+# PyTorch 和 torchvision 的安装命令按 GPU 或 CPU 选择，见 README。
+numpy==2.5.4
+matplotlib==3.11.2
+ipykernel==7.4.0
+jupyterlab==4.6.6
+nbconvert==7.17.2

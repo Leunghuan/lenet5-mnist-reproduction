@@ -1,0 +1,10 @@
+{
+  "total": 10000,
+  "correct": 9886,
+  "errors": 114,
+  "accuracy": 0.9886,
+  "error_rate": 0.0114,
+  "diagonal": 9886,
+  "off_diagonal": 114,
+  "checkpoint_sha256": "a47ea9e0f8f6cddc3882c486b26169aab158ac4968bcac3b2d1e918160855d3d"
+}
