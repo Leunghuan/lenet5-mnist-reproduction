@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "torchvision": "0.24.1+cu128",
+  "python": "3.13.14",
+  "cuda": "12.8",
+  "batch_size": 64,
+  "epochs": 20,
+  "pilot_epochs": 2,
+  "pilot_train": 55000,
+  "pilot_valid": 5000,
+  "final_train": 60000,
+  "test": 10000,
+  "lr_candidates": [
+    0.01,
+    0.03
+  ],
+  "selected_lr": 0.03,
+  "lr_milestones": [
+    10,
+    15
+  ],
+  "lr_gamma": 0.3,
+  "optimizer": "SGD",
+  "momentum": 0.9,
+  "weight_decay": 0,
+  "loss": "cross_entropy",
+  "augmentation": false,
+  "precision": "FP16 AMP",
+  "evaluation_precision": "FP32",
+  "input_shape": [
+    1,
+    32,
+    32
+  ],
+  "weights": "None",
+  "train_seconds": 420.74072580004577,
+  "started_at": "2026-12-24T09:46:22.799358+08:00",
+  "peak_allocated_mib": 462.2158203125,
+  "checkpoint_sha256": "331734fbecf669c506b434c544f21e4c27182dd8485ee1794a4604b9bc45a8e1",
+  "split_sha256": "7cd1a1e010482b25004c00bf2e3caae398061dfa812ba311e56e8b6b9b4cdc7a"
+}

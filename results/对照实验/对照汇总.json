@@ -1,0 +1,78 @@
+{
+  "total": 10000,
+  "lenet5": {
+    "correct": 9886,
+    "errors": 114,
+    "error_rate": 0.0114,
+    "accuracy": 0.9886,
+    "macro_f1": 0.9884827772484787,
+    "top_errors": [
+      {
+        "true": 9,
+        "predicted": 4,
+        "count": 8
+      },
+      {
+        "true": 5,
+        "predicted": 3,
+        "count": 7
+      },
+      {
+        "true": 6,
+        "predicted": 5,
+        "count": 6
+      },
+      {
+        "true": 9,
+        "predicted": 8,
+        "count": 6
+      },
+      {
+        "true": 4,
+        "predicted": 9,
+        "count": 5
+      }
+    ]
+  },
+  "resnet18": {
+    "correct": 9946,
+    "errors": 54,
+    "error_rate": 0.0054,
+    "accuracy": 0.9946,
+    "macro_f1": 0.9945297287156706,
+    "top_errors": [
+      {
+        "true": 5,
+        "predicted": 3,
+        "count": 6
+      },
+      {
+        "true": 4,
+        "predicted": 9,
+        "count": 4
+      },
+      {
+        "true": 9,
+        "predicted": 4,
+        "count": 4
+      },
+      {
+        "true": 2,
+        "predicted": 7,
+        "count": 3
+      },
+      {
+        "true": 6,
+        "predicted": 0,
+        "count": 3
+      }
+    ]
+  },
+  "paired": {
+    "both_correct": 9868,
+    "only_lenet_correct": 18,
+    "only_resnet_correct": 78,
+    "both_wrong": 36
+  },
+  "net_errors_reduced": 60
+}
